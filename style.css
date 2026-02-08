@@ -1,0 +1,217 @@
+ {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Navigation Bar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffb6c1; /* Baby pink */
+    padding: 15px 30px;
+    color: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav .logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Sections */
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+#home {
+    background-color: #ffe6f0; /* Light baby pink */
+}
+
+#about {
+    background-color: #ffd6e8;
+}
+
+#contact {
+    background-color: #ffcce0;
+}
+
+/* Headings */
+h1, h2 {
+    color: #800040; /* Dark pink for contrast */
+    margin-bottom: 20px;
+}
+
+/* Paragraphs */
+p {
+    color: #4d001f;
+    font-size: 18px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Form Styling */
+form {
+    max-width: 500px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #800040;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ff99c8;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+form input:focus, form textarea:focus {
+    border-color: #ff66b3;
+    outline: none;
+}
+
+form button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #ff99c8; /* Soft pink button */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+form button:hover {
+    background-color: #ff66b3; /* Darker pink on hover */
+}
+
+.cat-container {
+    position: fixed;
+    right: 20px;
+    bottom: 50px;
+    width: 80px;
+    z-index: 1000;
+    animation: jump 2s infinite;
+}
+
+.cat {
+    width: 100%;
+    display: block;
+}
+
+@keyframes jump {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+/* Pixel Cat Styles */
+.pixel-cat {
+    position: fixed;
+    right: 20px;
+    bottom: 50px;
+    width: 40px;
+    height: 40px;
+    animation: jump 2s infinite;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Ears */
+.pixel-cat .ear {
+    width: 10px;
+    height: 10px;
+    background-color: #ff66b3;
+    margin: 0 5px;
+    display: inline-block;
+}
+.pixel-cat .ear.left {
+    transform: rotate(-20deg);
+}
+.pixel-cat .ear.right {
+    transform: rotate(20deg);
+}
+
+/* Head */
+.pixel-cat .head {
+    width: 30px;
+    height: 30px;
+    background-color: #ff99c8;
+    margin-top: -5px;
+    border-radius: 4px;
+    position: relative;
+}
+
+/* Eyes */
+.pixel-cat .head::before,
+.pixel-cat .head::after {
+    content: '';
+    position: absolute;
+    width: 5px;
+    height: 5px;
+    background-color: #000;
+    top: 10px;
+    border-radius: 50%;
+}
+.pixel-cat .head::before {
+    left: 5px;
+}
+.pixel-cat .head::after {
+    right: 5px;
+}
+
+/* Body */
+.pixel-cat .body {
+    width: 20px;
+    height: 20px;
+    background-color: #ff99c8;
+    margin-top: -5px;
+    border-radius: 4px;
+}
+
+/* Tail */
+.pixel-cat .tail {
+    width: 10px;
+    height: 10px;
+    background-color: #ff66b3;
+    margin-top: -5px;
+    border-radius: 3px;
+}
+
+/* Jump Animation */
+@keyframes jump {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
